@@ -3,13 +3,13 @@ using namespace std;
 
 int main() {
     const int n = 7;  
-    int tiket[n] = {12, 5, 23, 8, 15, 3, 19};  
+    int tiket[n] = {12, 5, 23, 8, 15, 3, 19, 14, 24, 10};  
     
     int target; 
     int posisi = -1;  
     
     cout << "Cari Nomor Tiket di Antrian Bioskop" << endl;
-    cout << "Daftar tiket: 12, 5, 23, 8, 15, 3, 19" << endl;
+    cout << "Daftar tiket: 12, 5, 23, 8, 15, 3, 19, 14, 24, 10" << endl;
     cout << "Masukkan nomor tiket Anda: ";
     cin >> target;  
     
